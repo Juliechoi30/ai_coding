@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>투두리스트</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 투두리스트</h1>
+            <div class="view-toggle">
+                <button id="listViewBtn" class="toggle-btn active">리스트</button>
+                <button id="calendarViewBtn" class="toggle-btn">달력</button>
+            </div>
+        </header>
+
+        <main>
+            <!-- 할일 추가 폼 -->
+            <div class="add-todo-section">
+                <div class="input-group">
+                    <input type="text" id="todoInput" placeholder="새로운 할일을 입력하세요...">
+                    <input type="date" id="todoDate">
+                    <button id="addBtn">추가</button>
+                </div>
+            </div>
+
+            <!-- 리스트 뷰 -->
+            <div id="listView" class="view-section">
+                <div class="todo-list">
+                    <h2>할일 목록</h2>
+                    <ul id="todoList"></ul>
+                </div>
+            </div>
+
+            <!-- 달력 뷰 -->
+            <div id="calendarView" class="view-section hidden">
+                <div class="calendar">
+                    <div class="calendar-header">
+                        <button id="prevMonth">‹</button>
+                        <h2 id="currentMonth"></h2>
+                        <button id="nextMonth">›</button>
+                    </div>
+                    <div class="calendar-grid">
+                        <div class="calendar-weekdays">
+                            <div>일</div>
+                            <div>월</div>
+                            <div>화</div>
+                            <div>수</div>
+                            <div>목</div>
+                            <div>금</div>
+                            <div>토</div>
+                        </div>
+                        <div id="calendarDays"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
